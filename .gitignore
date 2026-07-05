@@ -1,3 +1,11 @@
 node_modules
 build
 dist
+.DS_Store
+.env
+
+# React Router
+.react-router
+
+# SQLite
+data

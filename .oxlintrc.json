@@ -1,7 +1,16 @@
 {
   "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["typescript", "react", "unicorn", "oxc"],
-  "ignorePatterns": ["node_modules", "apps/web/build/**", "apps/api/dist/**"],
+  "plugins": [
+    "typescript",
+    "react",
+    "unicorn",
+    "oxc"
+  ],
+  "ignorePatterns": [
+    "node_modules",
+    "build/**",
+    ".react-router/**"
+  ],
   "categories": {
     "correctness": "error"
   },
